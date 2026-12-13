@@ -51,7 +51,7 @@
     var FRONT = ["images/lion-front.jpg", "center 70%", "The front of the Lion, with its painted Bar and Dining lettering"];
     var PLATES = ["images/plates.jpg", "center 35%", "A member of the Lion team carrying a bowl of chips and a rice bowl topped with chilli and spring onion"];
     var PHOTOS = {  // the photo follows the day: roast, poker, pizza, tapas. Thursday and Saturday have no night of their own, so they show plates of food from the Lion's own posts; Monday (closed) shows the pub.
-      0: ["images/roast.jpg", "center 65%", "Sunday roast beef with a Yorkshire pudding, gravy and a glass of red wine"],
+      0: ["images/roast-sunday.jpg", "center 60%", "A roast dinner with Yorkshire pudding, roast potatoes and gravy, with pigs in blankets and cauliflower cheese on the side"],  // a different roast from the band above, so Sunday never shows the same photo twice
       1: FRONT, 4: PLATES, 6: PLATES,
       2: ["images/poker-night.jpg", "center 40%", "Poker night at the Lion, players around an orange poker table under the old beams"],
       3: ["images/pizza.jpg", "center 55%", "A wood-fired pizza topped with burrata, Parma ham and rocket"],
