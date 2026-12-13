@@ -161,6 +161,27 @@
       "short": "Bex live",
       "image": "images/events/bex-live.jpg",
       "image_alt": "Live music poster: Bex, Sunday 20th December, 2pm"
+    },
+    {
+      "id": "quiz-night",
+      "title": "Quiz Night",
+      "type": "quiz",
+      "date": "2026-12-27",
+      "time": "7pm",
+      "poster": "disco",
+      "blurb": "Gather your team and test your knowledge at our Christmas week quiz. Book your table now.",
+      "short": "Quiz"
+    },
+    {
+      "id": "nye-the-ams",
+      "title": "New Year's Eve with The AM's",
+      "type": "music",
+      "date": "2026-12-31",
+      "time": "9pm",
+      "poster": "disco",
+      "price": "Free, ticket needed",
+      "blurb": "See in the New Year with live music from The AM's, plus a free evening buffet. The event is free, but you'll need a ticket: collect yours from behind the bar.",
+      "short": "NYE: The AM's"
     }
   ]
 }

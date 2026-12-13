@@ -6,7 +6,7 @@
   var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   var KIND = { regular: "Menu", special: "Special", themed: "Themed night" };
-  var TYPE = { music: "Live music", party: "Party night", workshop: "Workshop", poker: "Poker", food: "Food night" };
+  var TYPE = { music: "Live music", party: "Party night", workshop: "Workshop", poker: "Poker", food: "Food night", quiz: "Quiz night" };
   function big(e) { return e.type === "party" || e.type === "workshop"; }
 
   function $(s, r) { return (r || document).querySelector(s); }
