@@ -1,17 +1,30 @@
 {
-  "_note": "Events for the mock-up. Weekly nights and the three dated events (31 Oct, 14 Nov, 25 Nov) come from the Lion's Facebook page (27 Oct 2026). Entries marked sample:true are invented to show a fuller calendar.",
+  "_note": "Events for the site. Weekly nights and dated events come from the Lion's own Facebook posts (Oct 2026, updated from posts of 3 to 13 Dec 2026). Past dated events drop off by themselves. Entries marked sample:true are invented and never shown.",
   "events": [
     {
       "id": "poker-night",
-      "title": "Poker Night",
+      "title": "Games Night and Poker",
       "type": "poker",
       "recurs": "Tuesday",
       "time": "From 7:30pm",
       "poster": "poker",
-      "blurb": "Weekly poker night, run with Redtooth Poker. The kitchen is closed on Tuesdays, so it's drinks only.",
+      "blurb": "Weekly games night and poker, run with Redtooth Poker. Make a night of it with 2For1 burgers.",
       "todo": "TODO: confirm how to join in and whether there's a cost.",
       "image": "images/events/poker-night.jpg",
-      "image_alt": "Poker Night poster: play here on Tuesday"
+      "image_alt": "Poker Night poster: play here on Tuesday",
+      "short": "Games and Poker"
+    },
+    {
+      "id": "two-for-one-burgers",
+      "title": "2For1 Burgers",
+      "type": "food",
+      "recurs": "Tuesday",
+      "time": "Evening",
+      "poster": "pizza",
+      "blurb": "Two burgers for the price of one, every Tuesday. Book a table on 01206 911385 or bookings@thelionearlscolne.com.",
+      "menu_id": "main-menu",
+      "menu_section": "Pub Classics",
+      "todo": "TODO: Craig to confirm Tuesday food times (from the Lion's Facebook post of 4 Dec 2026, which gives no times)."
     },
     {
       "id": "two-for-one-pizza",
@@ -25,6 +38,16 @@
       "image": "images/pizza.jpg",
       "image_alt": "A wood-fired pizza topped with burrata, Parma ham and rocket",
       "menu_section": "Our Pizzas"
+    },
+    {
+      "id": "two-for-one-curries",
+      "title": "2For1 Curries",
+      "type": "food",
+      "recurs": "Thursday",
+      "time": "Evening",
+      "poster": "tapas",
+      "blurb": "Something new for Thursday nights: two curries for the price of one. Book a table on 01206 911385 or bookings@thelionearlscolne.com.",
+      "todo": "TODO: Craig to confirm Thursday curry times (from the Lion's Facebook posts of 4 and 9 Dec 2026, which give no times)."
     },
     {
       "id": "tapas-friday",
@@ -55,7 +78,7 @@
       "date": "2026-10-31",
       "time": "8:30pm",
       "poster": "circus",
-      "featured": true,
+      "featured": false,
       "blurb": "A creepy circus-themed Halloween night with music, drinks and plenty of spooky fun, with DJ Beeber.",
       "details": [
         "Music and dancing with DJ Beeber",
@@ -82,7 +105,8 @@
         "£2 per card"
       ],
       "image": "images/events/disco-bingo.jpg",
-      "image_alt": "Disco Bingo poster: Saturday 14th November, 9pm, £2 per card"
+      "image_alt": "Disco Bingo poster: Saturday 14th November, 9pm, £2 per card",
+      "featured": false
     },
     {
       "id": "wreath-making",
@@ -98,7 +122,39 @@
         "Seasonal treats"
       ],
       "todo": "TODO: start time, price and how to book (the Lion says more details are coming).",
-      "short": "Wreath Making"
+      "short": "Wreath Making",
+      "featured": false
+    },
+    {
+      "id": "christmas-carols",
+      "title": "Christmas Carols",
+      "type": "party",
+      "date": "2026-12-15",
+      "time": "7:30pm",
+      "poster": "wreath",
+      "featured": true,
+      "blurb": "A festive evening of Christmas carols and plenty of seasonal cheer. The perfect excuse to get together before Christmas.",
+      "short": "Carols"
+    },
+    {
+      "id": "karaoke-night",
+      "title": "Karaoke Night",
+      "type": "party",
+      "date": "2026-12-18",
+      "time": "8pm",
+      "poster": "disco",
+      "blurb": "Karaoke is back for a festive Friday night. First up to sing, joining in with friends, or just there for the atmosphere: come and join us.",
+      "short": "Karaoke"
+    },
+    {
+      "id": "bex-live",
+      "title": "Live music with Bex",
+      "type": "music",
+      "date": "2026-12-20",
+      "time": "2pm",
+      "poster": "tapas",
+      "blurb": "An afternoon of live music with Bex. A few drinks, good food and live music before Christmas.",
+      "short": "Bex live"
     }
   ]
 }
