@@ -134,7 +134,9 @@
       "poster": "wreath",
       "featured": true,
       "blurb": "A festive evening of Christmas carols and plenty of seasonal cheer. The perfect excuse to get together before Christmas.",
-      "short": "Carols"
+      "short": "Carols",
+      "image": "images/events/christmas-carols.jpg",
+      "image_alt": "Christmas Carols at The Lion poster: Tuesday 15th December, 7:30pm"
     },
     {
       "id": "karaoke-night",
@@ -144,7 +146,9 @@
       "time": "8pm",
       "poster": "disco",
       "blurb": "Karaoke is back for a festive Friday night. First up to sing, joining in with friends, or just there for the atmosphere: come and join us.",
-      "short": "Karaoke"
+      "short": "Karaoke",
+      "image": "images/events/karaoke-night.jpg",
+      "image_alt": "Karaoke Night poster: Friday 18th December, 8pm"
     },
     {
       "id": "bex-live",
@@ -154,7 +158,9 @@
       "time": "2pm",
       "poster": "tapas",
       "blurb": "An afternoon of live music with Bex. A few drinks, good food and live music before Christmas.",
-      "short": "Bex live"
+      "short": "Bex live",
+      "image": "images/events/bex-live.jpg",
+      "image_alt": "Live music poster: Bex, Sunday 20th December, 2pm"
     }
   ]
 }
