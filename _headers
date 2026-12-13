@@ -1,0 +1,9 @@
+# Cloudflare Pages headers.
+
+# The pages.dev copies (test site and preview branches) stay out of search even after launch.
+# Only the real domain gets indexed.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
