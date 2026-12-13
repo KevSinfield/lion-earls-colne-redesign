@@ -155,7 +155,13 @@
           ]
         }
       ],
-      "offers": [],
+      "offers": [
+        {
+          "title": "Set menu",
+          "headline": "Two courses £29.95. Three courses £36.95",
+          "detail": "£10 deposit per person to book. Pre-orders needed in advance."
+        }
+      ],
       "events": [],
       "footnote": "Please let a member of staff know if you have any dietary requirements.",
       "todo": "Copied word for word from the Lion's festive menu picture (Facebook, 3 Dec 2026). Serving times assumed to match the main menu's Thu to Sat times: Craig to confirm."
