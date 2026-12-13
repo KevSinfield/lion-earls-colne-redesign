@@ -8,7 +8,7 @@ window.LION = {
   email: "bookings@thelionearlscolne.com",   // the address the Lion gives for bookings in its own Facebook posts (Dec 2026)
   bookingUrl: "https://booking.stampede.ai/v3/977f7f54-ec77-4e9e-82a9-6c597b43e504/HXK4R7238COI",   // the Lion's own Stampede link (from Kev, 30 Oct 2026). Every Book button follows this one line.
   // Contact form delivery: a free Web3Forms access key (web3forms.com, sign up with the address that should get the messages). The key is safe to publish; the address stays private. Empty = the form says it is not switched on yet.
-  formKey: "",
+  formKey: "4131f88a-eb53-44ec-af37-3fc3995162ed",  // Web3Forms public access key, form "Lion website contact form", registered to the bookings inbox (13 Dec 2026)
   facebook: "https://www.facebook.com/profile.php?id=61594219600168",
 
   // From the Lion's "Updated opening hours" Facebook post of 15 Oct 2026 (supersedes the 2 Oct graphic).
