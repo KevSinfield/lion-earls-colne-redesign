@@ -1,6 +1,166 @@
 {
   "menus": [
     {
+      "id": "festive-menu",
+      "venue": "The Lion Earls Colne",
+      "title": "Christmas Fayre",
+      "subtitle": "Two courses £29.95. Three courses £36.95",
+      "kind": "special",
+      "blurb": "Our festive menu, Thursday to Saturday until Christmas Eve. Two courses £29.95, three courses £36.95.",
+      "served_text": "Thu to Sat, lunch and evening, until 24 December",
+      "served": [
+        {
+          "days": [
+            4,
+            5,
+            6
+          ],
+          "from": 12.5,
+          "to": 14.5
+        },
+        {
+          "days": [
+            4,
+            5,
+            6
+          ],
+          "from": 17.5,
+          "to": 20.5
+        }
+      ],
+      "valid_from": "2026-11-26",
+      "valid_to": "2026-12-24",
+      "intro": "A £10 deposit per person secures your booking, and we need your pre-order in advance.",
+      "sections": [
+        {
+          "name": "Starters",
+          "items": [
+            {
+              "name": "Spiced Carrot & Ginger Soup",
+              "price": null,
+              "description": "Served with warm artisan sourdough.",
+              "tags": [
+                "vegetarian",
+                "vegan",
+                "gluten free"
+              ],
+              "label": null
+            },
+            {
+              "name": "Prawn & Crayfish Cocktail",
+              "price": null,
+              "description": "With brandy-infused Marie Rose sauce, diced avocado and malted brown bread.",
+              "tags": [],
+              "label": "Gluten free available"
+            },
+            {
+              "name": "Whipped Goats' Cheese & Beetroot Tartlet",
+              "price": null,
+              "description": "Roasted candied beetroots, candied walnuts and micro basil in a crisp pastry case.",
+              "tags": [
+                "vegetarian"
+              ],
+              "label": null
+            },
+            {
+              "name": "Crispy Pork Belly Bites",
+              "price": null,
+              "description": "Glazed in spiced honey, served with an apple & celeriac slaw.",
+              "tags": [
+                "gluten free"
+              ],
+              "label": null
+            }
+          ]
+        },
+        {
+          "name": "Mains",
+          "items": [
+            {
+              "name": "Traditional Roast Turkey Breast",
+              "price": null,
+              "description": "Duck fat roast potatoes, pig in blanket, sage & onion stuffing, Yorkshire pudding, seasonal greens and pan gravy.",
+              "tags": [],
+              "label": null
+            },
+            {
+              "name": "Slow-Roasted Braised Beef Featherblade",
+              "price": null,
+              "description": "Creamy garlic mash, glazed baby carrots, braised red cabbage and a rich red wine & thyme reduction.",
+              "tags": [
+                "gluten free"
+              ],
+              "label": null
+            },
+            {
+              "name": "Chestnut & Cranberry Pie",
+              "price": null,
+              "description": "Roast potatoes, braised red cabbage, maple-glazed parsnips, greens and vegan red wine gravy.",
+              "tags": [
+                "vegan"
+              ],
+              "label": null
+            },
+            {
+              "name": "Pan-Seared Sea Bass Fillet",
+              "price": null,
+              "description": "Crushed new potatoes, buttered leeks, samphire and a prawn bisque.",
+              "tags": [
+                "gluten free"
+              ],
+              "label": null
+            }
+          ]
+        },
+        {
+          "name": "Desserts",
+          "items": [
+            {
+              "name": "Traditional Christmas Pudding",
+              "price": null,
+              "description": "Served warm with brandy butter or warm brandy sauce.",
+              "tags": [
+                "vegetarian"
+              ],
+              "label": "Vegan available"
+            },
+            {
+              "name": "Sticky Toffee Pudding",
+              "price": null,
+              "description": "With rich butterscotch sauce and clotted cream.",
+              "tags": [
+                "vegetarian"
+              ],
+              "label": null
+            },
+            {
+              "name": "Orange & Cinnamon Crème Brûlée",
+              "price": null,
+              "description": "Infused with warm winter spices, served with shortbread.",
+              "tags": [
+                "vegetarian",
+                "gluten free"
+              ],
+              "label": null
+            },
+            {
+              "name": "Festive British Cheese Board",
+              "price": null,
+              "description": "Selection of local cheeses (e.g. Stilton, Cheddar, Brie), artisan crackers, chutney and grapes.",
+              "tags": [
+                "vegetarian"
+              ],
+              "label": null
+            }
+          ]
+        }
+      ],
+      "offers": [],
+      "events": [],
+      "footnote": "Please let a member of staff know if you have any dietary requirements.",
+      "todo": "Copied word for word from the Lion's festive menu picture (Facebook, 3 Dec 2026). Serving times assumed to match the main menu's Thu to Sat times: Craig to confirm."
+    },
+    {
       "id": "main-menu",
       "venue": "The Lion Earls Colne",
       "title": "Main Menu",

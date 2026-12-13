@@ -27,7 +27,7 @@ window.LION = {
   // The week as the Lion actually runs it (Facebook, Oct 2026; 2For1 burgers and curries added from the 4 Dec 2026 post). TODO: confirm Tapas Friday is still running and its times.
   week: [
     { day: "Tuesday", title: "2For1 burgers", note: "Games night and poker from 7:30pm" },
-    { day: "Wednesday", title: "2For1 pizzas", note: "Food 5:30 to 8:30pm" },
+    { day: "Wednesday", title: "2For1 pizzas", note: "5:30 to 8:30pm. Eat in or take away" },
     { day: "Thursday", title: "2For1 curries", note: "Food lunch and evening" },
     { day: "Friday", title: "Tapas Friday", note: "5:30 to 8:30pm" },
     { day: "Saturday", title: "Open until 1am", note: "Food lunch and evening" },
